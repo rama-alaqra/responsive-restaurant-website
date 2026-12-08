@@ -1,4 +1,4 @@
-# Responsive-Restaurant-website-Created-using-HTML-CSS-and-Media-Queries
+# Responsive Restaurant Website
 
 ## whatch the video!!
 
