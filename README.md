@@ -1,31 +1,45 @@
 # Responsive Restaurant Website
 
-## whatch the video!!
+A fully responsive website for **Touché**, a fictional café and restaurant in Los Angeles, built with plain HTML, CSS and JavaScript (no frameworks).
 
-[![Everything Is AWESOME](https://image.shutterstock.com/image-vector/web-video-player-modern-design-600w-1499854778.jpg)](https://www.youtube.com/watch?v=d5xVrHndsgw "Everything Is AWESOME")
+**Live demo:** https://rama-alaqra.github.io/responsive-restaurant-website/
 
+**Video walkthrough:** [Watch on YouTube](https://www.youtube.com/watch?v=d5xVrHndsgw)
 
-## Touché Café
-This is a website for a café named Touché. The website includes information about the café, its menu, and a reservation form, and other information. The website is built with HTML, CSS, with using media queries. 
-
-## Assets
-The website includes the following assets:
-
-### CSS files:
-* all.min.css
-* media.min.css
-* style.min.css
-* Font-Awesome library is used for icons
 ## Features
-* Navigation bar with links to different sections of the website
-Header with information about the café and a button to make a reservation
-* Social media icons in the footer
-* A section for About Us, Menu, Reservation, News & Events, Gallery, and Contact
-Usage
 
-- To run the website, open the index.html file in a web browser.
+- **Responsive layout**, mobile first: works on phones, tablets and desktops (tested at 390px, 768px and 1440px wide)
+- **Navigation** that turns solid on scroll, highlights the section you're in, and collapses into a hamburger menu on small screens
+- **Menu with category filters**: All, Breakfast, Lunch, Sweets and Coffee
+- **Featured dishes carousel**: swipe on touch screens, arrow buttons on desktop
+- **Reservation form** with validation (name, phone, email, date from today on, opening hours) and a confirmation message
+- **Event cards** whose "Reserve" buttons fill in the event's date and time on the booking form
+- **Testimonials slider** with arrows, dots and swipe
+- **Newsletter sign-up** with email validation
+- **Photo gallery** in a masonry layout with a lightbox (keyboard arrows and Esc work)
+- **Live OpenStreetMap** embed, a back-to-top button and an auto-updating footer year
+- Accessibility: skip link, visible keyboard focus, labelled controls, and reduced motion respected
 
-- To make changes to the website, you can edit the HTML, CSS, and JavaScript files in a text editor. Bootstrap framework is used for layout and design, so you may need to consult the Bootstrap documentation for guidance on making changes.
+## Built with
 
-## Note
-You may need to update the links in the HTML file with your actual link, this file is just a template and the links are not active.
+- HTML5 and CSS3 (Flexbox, Grid, `clamp()`, media queries)
+- Vanilla JavaScript
+- Font Awesome icons, Playfair Display and Lato fonts
+
+## Project structure
+
+```
+index.html
+assets/
+  CSS/style.css     all styles
+  CSS/all.min.css   Font Awesome
+  js/main.js        interactions
+  IMAGES/           photos
+  webfonts/         Font Awesome fonts
+```
+
+## Run locally
+
+Clone the repo and open `index.html` in a browser. No build step needed.
+
+> This is a portfolio project. The reservation and newsletter forms run in the browser only and don't send data anywhere.
