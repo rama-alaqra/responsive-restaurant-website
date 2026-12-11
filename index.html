@@ -1,668 +1,415 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Preview - Bootstrap Themes</title>
-    <link rel="stylesheet" href="assets/CSS/all.min.css">
-    <link rel="stylesheet" href="assets/CSS/media.min.css">
-    <link rel="stylesheet" href="assets/CSS/style.min.css">
-  </head>
-  <body>
-    <!-- start navbar -->
-    <div class="navbar  overlay ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Touché — Café &amp; Restaurant in Los Angeles</title>
+  <meta name="description" content="Touché is a café and restaurant in the heart of Los Angeles: fresh coffee, all-day breakfast, lunch and award-winning doughnuts. Book a table online.">
+  <meta name="theme-color" content="#14110f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314110f'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='20' fill='%23f5a637'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="assets/CSS/all.min.css">
+  <link rel="stylesheet" href="assets/CSS/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Navbar -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <ul class="nav-links nav-left">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reservation">Reservation</a></li>
+      </ul>
+      <a class="brand" href="#top">Touché</a>
+      <ul class="nav-links nav-right">
+        <li><a href="#events">Events</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#reservation">Reservation</a>
+      <a href="#events">Events</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero-content">
+      <p class="kicker"><span>Café</span> / Restaurant</p>
+      <h1>Touché</h1>
+      <p class="lead">A café in the heart of Los Angeles. Fresh coffee all day, breakfast until 3, and doughnuts people cross town for. Eat in or take it to go.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#reservation">Make a reservation</a>
+        <a class="btn btn-ghost" href="#menu">See the menu</a>
+      </div>
+    </div>
+    <div class="hero-bottom">
+      <ul class="socials" aria-label="Social media">
+        <li><a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a></li>
+        <li><a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+        <li><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+      </ul>
+      <p class="address"><i class="fa-solid fa-location-dot"></i> 1234 Dining St., Los Angeles, CA 90012</p>
+    </div>
+  </section>
+
+  <main id="main">
+    <!-- About -->
+    <section class="about" id="about">
       <div class="container">
-        <a href="#" class="menu">
-          <i class="fa-solid fa-bars"></i>
-        </a>
-        <!-- Navbar left list -->
-        <div class="content-left">
-          <ul class="navbar-list">
-            <li class="nav-item">
-              <a href="#about-us">About Us</a>
-            </li>
-            <li class="nav-item">
-              <a href="#Menu">Menu</a>
-            </li>
-            <li class="nav-item">
-              <a href="#Reservation">Reservation</a>
-            </li>
-          </ul>
-        </div>
-        <!-- Navbar brand -->
-        <div class="content-center">
-          <a class="navbar-brand" href="./index.html">Touché</a>
-        </div>
-        <!-- Navbar right list -->
-        <div class="content-right">
-          <ul class="navbar-list">
-            <li class="nav-item">
-              <a href="#events">News &amp; Events</a>
-            </li>
-            <li class="nav-item">
-              <a href="#gallery">Gallery</a>
-            </li>
-            <li class="nav-item">
-              <a href="#contact">Contact</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <!-- end navbar -->
-    <!-- start header -->
-    <div class="header top">
-      <div class="overlay">
-        <div class="container w-100">
-          <!-- start header top -->
-          <div class="header-top">
-            <h6>
-              <span class="text-primary">Café</span> / Restaurant
-            </h6>
-            <h1> Touché </h1>
-            <p> A unique café located in the heart of Los Angeles. Always fresh coffee and biscuits. Open for indoor dining and to-go orders. </p>
-            <!-- Button -->
-            <a class="btn" href="#reservation"> Make reservation </a>
+        <div class="split">
+          <figure class="split-img">
+            <img src="assets/IMAGES/section1.jpg" alt="Three coffees on a wooden bar counter" loading="lazy" width="1281" height="1920">
+          </figure>
+          <div class="split-text">
+            <p class="eyebrow">Take a coffee break or stay for a meal</p>
+            <h2><em>Always</em> a good time</h2>
+            <p>We roast in small batches every week and bake everything on site each morning. Come for a quick espresso at the bar, or settle into a corner table with a book and a second cup. Nobody will rush you.</p>
           </div>
-          <!-- end header top -->
-          <!-- start header-bottom -->
-          <div class="header-bottom">
-            <div class="content-left">
-              <ul class="list">
-                <li class="item ">
-                  <a href="#">
-                    <i class="fa-brands fa-twitter"></i>
-                  </a>
-                </li>
-                <li class="item">
-                  <a href="#">
-                    <i class="fa-brands fa-facebook-f"></i>
-                  </a>
-                </li>
-                <li class="item">
-                  <a href="#">
-                    <i class="fa-brands fa-instagram"></i>
-                  </a>
-                </li>
-              </ul>
-            </div>
-            <div class="content-right">
-              <i class="fa-solid fa-location-dot"></i>
-              <p> 1234 Dining Str., Los Angeles, CA 12345-0000</p>
-            </div>
+        </div>
+        <div class="split split-rev">
+          <figure class="split-img">
+            <img src="assets/IMAGES/section2.jpg" alt="Pour-over coffee set up on the counter" loading="lazy" width="853" height="1280">
+          </figure>
+          <div class="split-text">
+            <p class="eyebrow">A menu with something for everyone</p>
+            <h2><em>Beautiful</em> outdoor seating</h2>
+            <p>Our shaded patio seats 40 and is dog-friendly. On warm evenings we string up the lights and keep the kitchen open late, so lunch can easily turn into dinner.</p>
           </div>
         </div>
       </div>
-    </div>
-    <!-- end header -->
-    <!-- start sec1 -->
-    <div class="section1" id="about-us">
+    </section>
+
+    <!-- Quote band -->
+    <section class="band" aria-label="About our coffee">
+      <p>Specialty coffee and award-winning doughnuts, served in a room where everyone feels at home.</p>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu" id="menu">
       <div class="container">
-        <div class="para ">
-          <div class="line"></div>
-          <p> Take a coffee break or enjoy a meal. </p>
+        <div class="section-head">
+          <h2>Menu</h2>
+          <p>A short menu that changes with the seasons. Everything is made in our kitchen the same day.</p>
         </div>
-        <!-- Image -->
-        <div class="img w-100">
-          <img src="assets/IMAGES/section1.jpg" alt="cofee">
-          <div class="child"></div>
+        <div class="tabs" role="tablist" aria-label="Menu categories">
+          <button class="tab is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="breakfast">Breakfast</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="lunch">Lunch</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="sweets">Sweets</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="coffee">Coffee</button>
         </div>
-        <div class="text">
-          <h2>
-            <em>Always</em> amazing experience
-          </h2>
-          <!-- Text -->
-          <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestias veritatis nisi, consequatur, laborum libero a neque ducimus. Porro rem illum quo nostrum quisquam asperiores. Possimus facilis velit, voluptatibus! </p>
-        </div>
+        <ul class="menu-list" id="menuList">
+          <li class="dish" data-cat="breakfast">
+            <img src="assets/IMAGES/menu4.jpg" alt="" loading="lazy">
+            <div class="dish-body"><h3>Sunny breakfast plate</h3><p>Two eggs, avocado, roast tomatoes, hummus and toasted rye.</p></div>
+            <span class="price">$14</span>
+          </li>
+          <li class="dish" data-cat="breakfast">
+            <img src="assets/IMAGES/menu3.jpg" alt="" loading="lazy">
+            <div class="dish-body"><h3>Butter croissant</h3><p>Laminated over three days and baked fresh every morning.</p></div>
+            <span class="price">$4.50</span>
+          </li>
+          <li class="dish" data-cat="breakfast">
+            <img src="assets/IMAGES/menu6.jpg" alt="" loading="lazy">
+            <div class="dish-body"><h3>Ricotta pancakes</h3><p>Golden ricotta fritters with sour cream and raspberry jam.</p></div>
+            <span class="price">$11</span>
+          </li>
+          <li class="dish" data-cat="lunch">
+            <img src="assets/IMAGES/menu1.jpg" alt="" loading="lazy">
+            <div class="dish-body"><h3>Touché smash burger</h3><p>Double patty, aged cheddar, bacon, pickles and house sauce.</p></div>
+            <span class="price">$16</span>
+          </li>
+          <li class="dish" data-cat="lunch">
+            <img src="assets/IMAGES/menu5.jpg" alt="" loading="lazy">
+            <div class="dish-body"><h3>Mezze platter</h3><p>Labneh, muhammara, tabbouleh, olives and warm flatbread. Serves two.</p></div>
+            <span class="price">$18</span>
+          </li>
+          <li class="dish" data-cat="sweets">
+            <img src="assets/IMAGES/menu2.jpg" alt="" loading="lazy">
+            <div class="dish-body"><h3>Sprinkle doughnut</h3><p>Brioche dough, vanilla glaze and rainbow sprinkles.</p></div>
+            <span class="price">$3.50</span>
+          </li>
+          <li class="dish" data-cat="coffee">
+            <img src="assets/IMAGES/header.jpg" alt="" loading="lazy">
+            <div class="dish-body"><h3>Iced latte</h3><p>Double shot over ice with whole, oat or almond milk.</p></div>
+            <span class="price">$5</span>
+          </li>
+          <li class="dish" data-cat="coffee">
+            <img src="assets/IMAGES/enjoy.jpg" alt="" loading="lazy">
+            <div class="dish-body"><h3>Cold brew flight</h3><p>Four single-origin cold brews, from black to sweet cream.</p></div>
+            <span class="price">$9</span>
+          </li>
+          <li class="dish" data-cat="coffee">
+            <img src="assets/IMAGES/section1.jpg" alt="" loading="lazy">
+            <div class="dish-body"><h3>Espresso tasting</h3><p>Espresso, cortado and cappuccino from this week's roast.</p></div>
+            <span class="price">$7</span>
+          </li>
+        </ul>
       </div>
-    </div>
-    <!-- end sec1  -->
-    <!-- strat sec2 -->
-    <div class="section2">
+    </section>
+
+    <!-- Featured dishes -->
+    <section class="featured" aria-labelledby="featuredTitle">
       <div class="container">
-        <!-- Text -->
-        <div class="para1">
-          <div class="line"></div>
-          <p> Great variety of foods you will enjoy. </p>
+        <div class="section-head row-head">
+          <div>
+            <h2 id="featuredTitle">Our <em>featured dishes</em></h2>
+            <p>The plates our regulars order again and again.</p>
+          </div>
+          <div class="arrows">
+            <button class="round" data-scroll="featuredTrack" data-dir="-1" aria-label="Previous dishes"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="round" data-scroll="featuredTrack" data-dir="1" aria-label="Next dishes"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
         </div>
-        <!-- Image -->
-        <div class="img1 w-100">
-          <img src="../assets/IMAGES/section2.jpg" alt="...">
-          <div class="child"></div>
-          <div class="child1"></div>
-        </div>
-        <!-- Heading -->
-        <div class="text1">
-          <h2>
-            <em>Beautiful</em> outdoor seating
-          </h2>
-          <!-- Text -->
-          <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ullam quae similique asperiores consequatur! Nihil temporibus qui enim. Accusamus voluptates a, et quidem! Quo, et? </p>
+        <div class="track" id="featuredTrack" tabindex="0" aria-label="Featured dishes, scroll sideways">
+          <article class="card">
+            <img src="assets/IMAGES/menu1.jpg" alt="Smash burger with cheddar and bacon" loading="lazy">
+            <div class="card-body"><h3>Touché smash burger</h3><p>Our best seller since day one.</p><span class="price">$16</span></div>
+          </article>
+          <article class="card">
+            <img src="assets/IMAGES/menu5.jpg" alt="Mezze platter with dips and flatbread" loading="lazy">
+            <div class="card-body"><h3>Mezze platter</h3><p>Made for sharing on the patio.</p><span class="price">$18</span></div>
+          </article>
+          <article class="card">
+            <img src="assets/IMAGES/menu4.jpg" alt="Breakfast plate with eggs and avocado" loading="lazy">
+            <div class="card-body"><h3>Sunny breakfast plate</h3><p>Served until 3 pm, every day.</p><span class="price">$14</span></div>
+          </article>
+          <article class="card">
+            <img src="assets/IMAGES/menu6.jpg" alt="Ricotta pancakes with jam" loading="lazy">
+            <div class="card-body"><h3>Ricotta pancakes</h3><p>Weekend favourite, now daily.</p><span class="price">$11</span></div>
+          </article>
+          <article class="card">
+            <img src="assets/IMAGES/menu2.jpg" alt="Doughnuts with sprinkles" loading="lazy">
+            <div class="card-body"><h3>Sprinkle doughnut</h3><p>Usually gone by noon.</p><span class="price">$3.50</span></div>
+          </article>
+          <article class="card">
+            <img src="assets/IMAGES/menu3.jpg" alt="Fresh croissants" loading="lazy">
+            <div class="card-body"><h3>Butter croissant</h3><p>Best with a flat white.</p><span class="price">$4.50</span></div>
+          </article>
         </div>
       </div>
-    </div>
-    <!-- end sec2 -->
-    <!-- start enjoy sec -->
-    <div class="enjoy">
-      <div class="line"></div>
-      <div class="para ">
-        <p> Enjoy our specialty coffees and award winning doughnuts in a friendly atmosphere. </p>
+    </section>
+
+    <!-- Reservation -->
+    <section class="reservation" id="reservation">
+      <div class="container narrow">
+        <div class="section-head center">
+          <h2>Make an online reservation</h2>
+          <p>Book a table for up to 8 people. For bigger groups, call us on <a href="tel:+19876543210">+1 987 654 3210</a>.</p>
+        </div>
+        <form class="res-form" id="resForm" novalidate>
+          <div class="field">
+            <label for="resName">Full name</label>
+            <input id="resName" name="name" type="text" autocomplete="name" required>
+            <small class="error">Please enter your name.</small>
+          </div>
+          <div class="field">
+            <label for="resPhone">Phone number</label>
+            <input id="resPhone" name="phone" type="tel" autocomplete="tel" required pattern="[0-9+()\-\s]{7,}">
+            <small class="error">Please enter a phone number (at least 7 digits).</small>
+          </div>
+          <div class="field">
+            <label for="resEmail">Email address</label>
+            <input id="resEmail" name="email" type="email" autocomplete="email" required>
+            <small class="error">Please enter a valid email address.</small>
+          </div>
+          <div class="field">
+            <label for="resGuests">Guests</label>
+            <select id="resGuests" name="guests">
+              <option value="1">1 person</option>
+              <option value="2" selected>2 people</option>
+              <option value="3">3 people</option>
+              <option value="4">4 people</option>
+              <option value="5">5 people</option>
+              <option value="6">6 people</option>
+              <option value="7">7 people</option>
+              <option value="8">8 people</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="resDate">Date</label>
+            <input id="resDate" name="date" type="date" required>
+            <small class="error">Please choose today or a later date.</small>
+          </div>
+          <div class="field">
+            <label for="resTime">Time</label>
+            <input id="resTime" name="time" type="time" value="18:00" min="09:00" max="22:00" step="900" required>
+            <small class="error">We take bookings from 9:00 AM to 10:00 PM.</small>
+          </div>
+          <button class="btn btn-block" type="submit">Reserve a table</button>
+          <p class="form-note">Demo website: reservations are not sent to a real restaurant.</p>
+        </form>
+        <div class="confirm" id="resConfirm" role="status" aria-live="polite" hidden></div>
       </div>
-    </div>
-    <!-- end enjoy sec -->
-    <!-- start menu sec -->
-    <div class="Menu  border1" id="Menu">
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" aria-labelledby="testiTitle">
+      <div class="container narrow">
+        <div class="section-head center">
+          <h2 id="testiTitle">What guests say about us</h2>
+        </div>
+        <div class="slider" id="slider">
+          <div class="slides" id="slides">
+            <figure class="slide">
+              <img src="assets/IMAGES/testimonials/person1.jpg" alt="Emma Williams" loading="lazy">
+              <blockquote>“The best flat white I've had in LA, and the croissants are unreal. I work from the corner table two mornings a week.”</blockquote>
+              <figcaption>Emma Williams</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="assets/IMAGES/testimonials/person2.jpg" alt="Liam Smith" loading="lazy">
+              <blockquote>“We booked the patio for a birthday dinner. Friendly staff, great burgers, and they brought out a doughnut with a candle in it.”</blockquote>
+              <figcaption>Liam Smith</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="assets/IMAGES/testimonials/person3.jpg" alt="Olivia Johnson" loading="lazy">
+              <blockquote>“Lovely quiet spot for brunch. The mezze platter is easily enough for two, and they're happy to bring a bowl of water for the dog.”</blockquote>
+              <figcaption>Olivia Johnson</figcaption>
+            </figure>
+          </div>
+          <div class="slider-controls">
+            <button class="round" id="prevSlide" aria-label="Previous review"><i class="fa-solid fa-chevron-left"></i></button>
+            <div class="dots" id="dots"></div>
+            <button class="round" id="nextSlide" aria-label="Next review"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events -->
+    <section class="events" id="events">
       <div class="container">
-        <div class="Menu-desc">
-          <h2> Menu options </h2>
-          <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione numquam eos perferendis itaque hic unde, ad, laudantium minima. </p>
-        </div>
-        <div class="menu-navbar">
-          <ul class="list">
-            <li class="list-item active">
-              <a href="#main"> Mains </a>
-            </li>
-            <li class="list-item">
-              <a href="#lunch"> Lunch </a>
-            </li>
-            <li class="list-item">
-              <a href="#dinner"> Dinner </a>
-            </li>
-            <li class="list-item">
-              <a href="#drinks"> Drinks </a>
-            </li>
-          </ul>
-        </div>
-        <!-- Content -->
-        <div class="menu-content">
-          <div class="content-item  border">
-            <!-- Image -->
-            <div class="content-img">
-              <img class="menu-img w-100" src="assets/IMAGES/menu1.jpg" alt="food">
-            </div>
-            <div class="content-data">
-              <!-- Heading -->
-              <h5>Lorem ipsum dolor sit amet</h5>
-              <!-- Text -->
-              <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Modi, obcaecati! Sapiente laudantium. </p>
-            </div>
-            <!-- Price -->
-            <div class="price"> $15 </div>
-          </div>
-          <div class="content-item border">
-            <div class="content-img">
-              <img class="menu-img w-100" src="assets/IMAGES/menu2.jpg" alt="food">
-            </div>
-            <div class="content-data">
-              <!-- Heading -->
-              <h5>Fusce id ante ut arcu</h5>
-              <!-- Text -->
-              <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Modi, obcaecati! Sapiente laudantium. </p>
-            </div>
-            <!-- Price -->
-            <div class="price"> $23 </div>
-          </div>
-          <div class="content-item  border">
-            <!-- Image -->
-            <div class="content-img">
-              <img class="menu-img w-100" src="assets/IMAGES/menu3.jpg" alt="food">
-            </div>
-            <div class="content-data">
-              <!-- Heading -->
-              <h5>Fusce sed dolor eget tortor</h5>
-              <!-- Text -->
-              <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Modi, obcaecati! Sapiente laudantium. </p>
-            </div>
-            <!-- Price -->
-            <div class="price"> $16 </div>
-          </div>
-          <div class="content-item  border">
-            <!-- Image -->
-            <div class="content-img">
-              <img class="menu-img w-100" src="assets/IMAGES/menu4.jpg" alt="food">
-            </div>
-            <div class="content-data">
-              <!-- Heading -->
-              <h5>Lorem ipsum dolor sit amet</h5>
-              <!-- Text -->
-              <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Modi, obcaecati! Sapiente laudantium. </p>
-            </div>
-            <div class="price">
-              <!-- Price --> $15
-            </div>
-          </div>
-          <div class="content-item  border">
-            <!-- Image -->
-            <div class="content-img">
-              <img class="menu-img  w-100" src="assets/IMAGES/menu5.jpg" alt="food">
-            </div>
-            <div class="content-data">
-              <!-- Heading -->
-              <h5>Fusce id ante ut arcu</h5>
-              <!-- Text -->
-              <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Modi, obcaecati! Sapiente laudantium. </p>
-            </div>
-            <div class="price">
-              <!-- Price --> $23
-            </div>
-          </div>
-          <div class="content-item  border">
-            <div class="content-img">
-              <img class="menu-img w-100" src="assets/IMAGES/menu6.jpg" alt="food">
-            </div>
-            <div class="content-data">
-              <!-- Heading -->
-              <h5>Fusce sed dolor eget tortor</h5>
-              <!-- Text -->
-              <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Modi, obcaecati! Sapiente laudantium. </p>
-            </div>
-            <div class="price">
-              <!-- Price --> $16
-            </div>
-          </div>
+        <div class="section-head center">
+          <h2>Upcoming events</h2>
+          <p>Live music, tastings and workshops. Seats are limited, so book ahead.</p>
         </div>
       </div>
-    </div>
-    <!-- end menu sec -->
-    <!-- start dish sec -->
-    <div class="Dish      ">
-      <div class="container">
-        <div class="dish-desc">
-          <h2> Our <em>featured dishes</em>
-          </h2>
-          <p> Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam aliquam id sint accusamus eius voluptatum explicabo quae similique, quas. </p>
-        </div>
-        <!-- Content -->
-        <div class="dish-content   horizontal-scroll-wrapper ">
-          <div class="content-item  first">
-            <!-- Image -->
-            <div class="content-img">
-              <img class="menu-img w-100" src="assets/IMAGES/menu1.jpg" alt="food">
-            </div>
-            <div class="content-data">
-              <!-- Heading -->
-              <h5>Lorem ipsum dolor sit amet consectetur</h5>
-              <!-- Text -->
-              <p> In perspiciatis nisi dicta, aperiam magnam eaque laborum iste. </p>
-            </div>
-            <!-- Price -->
-            <div class="price"> $15 </div>
-          </div>
-          <div class="content-item ">
-            <div class="content-img">
-              <img class="menu-img w-100" src="assets/IMAGES/menu2.jpg" alt="food">
-            </div>
-            <div class="content-data">
-              <!-- Heading -->
-              <h5>Lorem ipsum dolor sit amet consectetur</h5>
-              <!-- Text -->
-              <p> In perspiciatis nisi dicta, aperiam magnam eaque laborum iste. </p>
-            </div>
-            <!-- Price -->
-            <div class="price"> $23 </div>
-          </div>
-          <div class="content-item  ">
-            <!-- Image -->
-            <div class="content-img">
-              <img class="menu-img w-100" src="assets/IMAGES/menu3.jpg" alt="food">
-            </div>
-            <div class="content-data">
-              <!-- Heading -->
-              <h5>Lorem ipsum dolor sit amet consectetur</h5>
-              <!-- Text -->
-              <p> In perspiciatis nisi dicta, aperiam magnam eaque laborum iste. </p>
-            </div>
-            <!-- Price -->
-            <div class="price"> $16 </div>
-          </div>
-          <div class="content-item  ">
-            <!-- Image -->
-            <div class="content-img">
-              <img class="menu-img w-100" src="assets/IMAGES/menu4.jpg" alt="food">
-            </div>
-            <div class="content-data">
-              <!-- Heading -->
-              <h5>Lorem ipsum dolor sit amet consectetur</h5>
-              <!-- Text -->
-              <p> In perspiciatis nisi dicta, aperiam magnam eaque laborum iste. </p>
-            </div>
-            <div class="price">
-              <!-- Price --> $15
-            </div>
-          </div>
-          <div class="content-item  ">
-            <!-- Image -->
-            <div class="content-img">
-              <img class="menu-img  w-100" src="assets/IMAGES/menu5.jpg" alt="food">
-            </div>
-            <div class="content-data">
-              <!-- Heading -->
-              <h5>Lorem ipsum dolor sit amet consectetur</h5>
-              <!-- Text -->
-              <p> In perspiciatis nisi dicta, aperiam magnam eaque laborum iste. </p>
-            </div>
-            <div class="price">
-              <!-- Price --> $23
-            </div>
-          </div>
-          <div class="content-item  ">
-            <div class="content-img">
-              <img class="menu-img w-100" src="assets/IMAGES/menu6.jpg" alt="food">
-            </div>
-            <div class="content-data">
-              <!-- Heading -->
-              <h5>Lorem ipsum dolor sit amet consectetur</h5>
-              <!-- Text -->
-              <p> In perspiciatis nisi dicta, aperiam magnam eaque laborum iste. </p>
-            </div>
-            <div class="price">
-              <!-- Price --> $16
-            </div>
-          </div>
-          <button class=" next">
-            <i class="fa-solid fa-chevron-down"></i>
-          </button>
-        </div>
-      </div>
-    </div>
-    <!-- end dish sec -->
-    <!-- start reservation sec -->
-    <div class="reservation" id="Reservation">
-      <div class="container">
-        <div class="above-content">
-          <!-- Heading -->
-          <h2> Make online reservation </h2>
-          <!-- Subheading -->
-          <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam illo praesentium sequi in cum, beatae maiores quae qui. </p>
-        </div>
-        <div class="form">
-          <!-- Form -->
-          <form>
-            <div class="left">
-              <!-- Full name -->
-              <div class="form-content">
-                <input class="form-control" id="user_name" name="user_name" type="text" placeholder="Full name" required="">
-              </div>
-              <!-- Phone number -->
-              <div class="form-content">
-                <input class="form-control" id="user_phone" name="user_phone" type="tel" placeholder="Phone number" required="">
-              </div>
-              <!-- Email address -->
-              <div class="form-content">
-                <input class="form-control" id="user_email" name="user_email" type="email" placeholder="Email address" required="">
-              </div>
-            </div>
-            <div class="right">
-              <!-- Guests -->
-              <div class="form-content">
-                <select class="form-select" id="guests" name="guests" required="">
-                  <option value="1">1 person</option>
-                  <option value="2" selected="">2 persons</option>
-                  <option value="3">3 persons</option>
-                  <option value="4">4 persons</option>
-                  <option value="5">5 persons</option>
-                </select>
-              </div>
-              <!-- Date -->
-              <div class="form-content">
-                <input class="form-control" id="date" name="date" type="date" value="2021-02-12" required="">
-              </div>
-              <!-- Time -->
-              <div class="form-content">
-                <input class="form-control" id="time" name="time" type="time" value="18:00" required="">
-              </div>
-            </div>
-            <!-- Button -->
-            <button class="btn" type="submit"> Reserve a table </button>
-          </form>
-        </div>
-      </div>
-    </div>
-    <!-- end reservation sec -->
-    <!-- start testimonials sec -->
-    <div class="testimonials border1">
-      <div class="container">
-        <div class="content-above">
-          <!-- Heading -->
-          <h2> What clients say about us </h2>
-          <!-- Subheading -->
-          <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. </p>
-        </div>
-        <div class="horizontal-scroll-wrapper">
-          <div class="person" id="p1">
-            <div class="image ">
-              <!-- Avatar -->
-              <img class="img-circle img-responsive" src="assets/IMAGES/testimonials/person1.jpg" alt="person">
-            </div>
-            <div class="quote">
-              <!-- Blockquote -->
-              <!-- <figure class="mx-auto mb-0" style="max-width: 500px;"> -->
-              <figure>
-                <blockquote class="blockquote">
-                  <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eos at veritatis vitae modi ex quis quibusdam error repudiandae adipisci dolore perspiciatis iste, vel fuga a, libero architecto ratione deleniti sequi. </p>
-                </blockquote>
-                <figcaption class="blockquote-footer"> Emma Williams </figcaption>
-              </figure>
-              <!-- </figure> -->
-            </div>
-          </div>
-          <div class="person" id="p2">
-            <div class="image">
-              <!-- Avatar -->
-              <img class="img img-circle img-responsive" src="assets/IMAGES/testimonials/person2.jpg" alt="person">
-            </div>
-            <div class="quote">
-              <!-- Blockquote -->
-              <!-- <figure class="mx-auto mb-0" style="max-width: 500px;"> -->
-              <figure>
-                <blockquote class="blockquote">
-                  <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eos at veritatis vitae modi ex quis quibusdam error repudiandae adipisci dolore perspiciatis iste, vel fuga a, libero architecto ratione deleniti sequi. </p>
-                </blockquote>
-                <figcaption class="blockquote-footer"> Liam Smith </figcaption>
-              </figure>
-              <!-- </figure> -->
-            </div>
-          </div>
-          <div class="person   " id="p3">
-            <div class="image">
-              <!-- Avatar -->
-              <img class="img img-circle img-responsive" src="assets/IMAGES/testimonials/person3.jpg" alt="person">
-            </div>
-            <div class="quote">
-              <!-- Blockquote -->
-              <!-- <figure class="mx-auto mb-0" style="max-width: 500px;"> -->
-              <figure>
-                <blockquote class="blockquote">
-                  <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eos at veritatis vitae modi ex quis quibusdam error repudiandae adipisci dolore perspiciatis iste, vel fuga a, libero architecto ratione deleniti sequi. </p>
-                </blockquote>
-                <figcaption class="blockquote-footer"> Olivia Johnson </figcaption>
-              </figure>
-              <!-- </figure> -->
-            </div>
-          </div>
-        </div>
-        <div class="move">
-          <a class="prev-icon btn" href="#p3">
-            <i class="fa-solid fa-chevron-left"></i>
-          </a>
-          <a class="next-icon btn" href="#p3">
-            <i class="fa-solid fa-chevron-right"></i>
-          </a>
-          <ol class="dots">
-            <li class="dot is-selected" aria-label="Page dot 1" aria-current="step"></li>
-            <li class="dot" aria-label="Page dot 2"></li>
-            <li class="dot" aria-label="Page dot 3"></li>
-          </ol>
-        </div>
-      </div>
-    </div>
-    <!-- end testimonials sec -->
-    <!-- start events sec -->
-    <div class="events" id="events">
-      <div class="container">
-        <div class="above-content">
-          <h2> Upcoming events </h2>
-          <p> Commodi rem veritatis quis eaque mollitia. </p>
-        </div>
-      </div>
-      <div class="events-header  ">
-        <div class="opacity">
-          <div class="container">
-            <div class="content">
-              <h3> September 30, 2017 </h3>
-              <h2> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorum voluptas, aut ea quae! </h2>
-              <p> Alias earum, labore doloremque iusto a modi et, dolorem veritatis iste quis ab. Facere est optio, voluptate molestias aspernatur impedit perferendis odit? </p>
-              <a class="btn" href="#"> Reserve a table </a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="events-bottom">
+      <div class="event-hero">
         <div class="container">
-          <div class="event " id="event1">
-            <div class="time">
-              <span class="day">29</span>
-              <span class="month">Sep</span>
-            </div>
-            <div class="details">
-              <a href="#"> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorum voluptas, aut ea quae! </a>
-            </div>
-            <div class="btn">
-              <!-- Button -->
-              <a href="#"> Reserve a table </a>
-            </div>
-          </div>
-          <div class="event" id="event2">
-            <div class="time">
-              <span class="day">28</span>
-              <span class="month">Sep</span>
-            </div>
-            <div class="details">
-              <a href="#"> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorum voluptas, aut ea quae! </a>
-            </div>
-            <div class="btn">
-              <!-- Button -->
-              <a href="#"> Reserve a table </a>
-            </div>
+          <div class="event-hero-text">
+            <p class="event-date">Saturday, January 16, 2027</p>
+            <h3>Live jazz night on the patio</h3>
+            <p>The Westside Trio plays two sets from 7 pm. Our kitchen serves a sharing menu all evening.</p>
+            <a class="btn" href="#reservation" data-book="2027-01-16" data-time="19:00">Reserve a table</a>
           </div>
         </div>
       </div>
-    </div>
-    <!-- end events sec -->
-    <!-- start Newsletter sec -->
-    <div class="Newsletter" id="news">
       <div class="container">
-        <div class="content-top">
-          <h2>Newsletter</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam illo praesentium sequi in cum, beatae maiores quae qui.</p>
-        </div>
-        <div class="form">
-          <form action=”mailto:1191344@student.birzeit.edu” method=”POST” enctype=”text/plain” name=”EmailForm”>
-            <input class="letter" type="email" value="" name="EMAIL">
-            <input class="btn" type="submit" value="Subscribe" name="subscribe">
-          </form>
-        </div>
+        <ul class="event-list">
+          <li class="event">
+            <div class="event-day"><span>29</span>Jan</div>
+            <div class="event-info"><h3>Latte art workshop</h3><p>Learn to pour hearts and rosettas with our head barista. 10 am to noon.</p></div>
+            <a class="btn btn-outline" href="#reservation" data-book="2027-01-29" data-time="10:00">Book a spot</a>
+          </li>
+          <li class="event">
+            <div class="event-day"><span>13</span>Feb</div>
+            <div class="event-info"><h3>Valentine's tasting menu</h3><p>Five courses for two, with optional wine pairing. Sittings at 6 and 8:30 pm.</p></div>
+            <a class="btn btn-outline" href="#reservation" data-book="2027-02-13" data-time="18:00">Reserve a table</a>
+          </li>
+        </ul>
       </div>
-    </div>
-    <!-- end Newsletter sec -->
-    <!-- start gallery sec -->
-    <div class="gallery" id="gallery">
-      <div class="cintainer">
-        <div class="top-content">
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <div class="container narrow center">
+        <h2>Newsletter</h2>
+        <p>One email a month with new dishes, events and the occasional free doughnut.</p>
+        <form class="news-form" id="newsForm" novalidate>
+          <label class="sr-only" for="newsEmail">Email address</label>
+          <input id="newsEmail" type="email" placeholder="Your email address" autocomplete="email" required>
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+        <p class="news-msg" id="newsMsg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-head center">
           <h2>Our gallery</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+          <p>A look around the café. Tap a photo to see it bigger.</p>
+        </div>
+        <div class="masonry" id="masonry">
+          <button class="g-item"><img src="assets/IMAGES/Gallery/1st-col.jpg" alt="Café interior" loading="lazy"></button>
+          <button class="g-item"><img src="assets/IMAGES/Gallery/2nd-col-1.jpg" alt="Coffee being served" loading="lazy"></button>
+          <button class="g-item"><img src="assets/IMAGES/Gallery/3rd-col-1.jpg" alt="Food on the table" loading="lazy"></button>
+          <button class="g-item"><img src="assets/IMAGES/Gallery/1st-col-2.jpg" alt="Guests at the café" loading="lazy"></button>
+          <button class="g-item"><img src="assets/IMAGES/Gallery/3rd-col-2.jpg" alt="Dishes from the kitchen" loading="lazy"></button>
+          <button class="g-item"><img src="assets/IMAGES/Gallery/2nd-col-2.jpg" alt="Coffee and pastries" loading="lazy"></button>
+          <button class="g-item"><img src="assets/IMAGES/Gallery/1st-col-3.jpg" alt="Table setting" loading="lazy"></button>
+          <button class="g-item"><img src="assets/IMAGES/Gallery/3rd-col-3.jpg" alt="Café details" loading="lazy"></button>
         </div>
       </div>
-      <div class="gallery-content">
-        <div class="container">
-          <div class="col1 ">
-            <img src="assets/IMAGES/Gallery/1st-col.jpg" alt="Gallery">
-            <img src="assets/IMAGES/Gallery/1st-col-2.jpg" alt="Gallery">
-            <img src="assets/IMAGES/Gallery/1st-col-3.jpg" alt="Gallery">
-          </div>
-          <div class="col2 ">
-            <img src="assets/IMAGES/Gallery/2nd-col-1.jpg" alt="Gallery">
-            <img src="assets/IMAGES/Gallery/2nd-col-2.jpg" alt="Gallery">
-          </div>
-          <div class="col3 ">
-            <img src="assets/IMAGES/Gallery/3rd-col-1.jpg" alt="Gallery">
-            <img src="assets/IMAGES/Gallery/3rd-col-2.jpg" alt="Gallery">
-            <img src="assets/IMAGES/Gallery/3rd-col-3.jpg" alt="Gallery">
-          </div>
+    </section>
+
+    <!-- Map -->
+    <section class="map" aria-label="Map">
+      <iframe title="Touché on the map" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-118.2600%2C34.0450%2C-118.2300%2C34.0620&amp;layer=mapnik&amp;marker=34.0536%2C-118.2453"></iframe>
+      <a class="map-link" href="https://www.openstreetmap.org/?mlat=34.0536&amp;mlon=-118.2453#map=16/34.0536/-118.2453" target="_blank" rel="noopener">Open larger map</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="#top">Touché</a>
+          <p>Neighbourhood café and restaurant in downtown Los Angeles, serving coffee, breakfast and lunch since 2016.</p>
+          <ul class="socials">
+            <li><a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a></li>
+            <li><a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+          </ul>
         </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-location-dot"></i> 1234 Dining St., Los Angeles, CA 90012</li>
+            <li><i class="fa-solid fa-phone-flip"></i> <a href="tel:+19876543210">+1 987 654 3210</a></li>
+            <li><i class="fa-regular fa-envelope"></i> <a href="mailto:hello@touche-cafe.com">hello@touche-cafe.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Opening hours</h3>
+          <dl class="hours">
+            <dt>Monday – Thursday</dt><dd>8:00 AM – 10:00 PM</dd>
+            <dt>Friday – Sunday</dt><dd>9:00 AM – 12:00 AM</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Touché. All rights reserved.</p>
+        <p>Designed and built by <a href="https://rama-alaqra.github.io" target="_blank" rel="noopener">Rama Alaqra</a></p>
       </div>
     </div>
-    <!-- end gallery sec -->
-    <!-- strat map sec -->
-    <div class="  map ">
-      <div class="map-marker ">
-        <svg>
-          <g transform="translate(3.0, 29.0)" fill="#000000">
-            <ellipse opacity="0.04" cx="10.5" cy="5.80029008" rx="10.5" ry="5.25002273"></ellipse>
-            <ellipse opacity="0.04" cx="10.5" cy="5.80029008" rx="10.5" ry="5.25002273"></ellipse>
-            <ellipse opacity="0.04" cx="10.5" cy="5.80029008" rx="9.5" ry="4.77275007"></ellipse>
-            <ellipse opacity="0.04" cx="10.5" cy="5.80029008" rx="8.5" ry="4.29549936"></ellipse>
-            <ellipse opacity="0.04" cx="10.5" cy="5.80029008" rx="7.5" ry="3.81822308"></ellipse>
-            <ellipse opacity="0.04" cx="10.5" cy="5.80029008" rx="6.5" ry="3.34094679"></ellipse>
-            <ellipse opacity="0.04" cx="10.5" cy="5.80029008" rx="5.5" ry="2.86367051"></ellipse>
-            <ellipse opacity="0.04" cx="10.5" cy="5.80029008" rx="4.5" ry="2.38636864"></ellipse>
-          </g>
-          <g fill="#3FB1CE">
-            <path d="M27,13.5 C27,19.074644 20.250001,27.000002 14.75,34.500002 C14.016665,35.500004 12.983335,35.500004 12.25,34.500002 C6.7499993,27.000002 0,19.222562 0,13.5 C0,6.0441559 6.0441559,0 13.5,0 C20.955844,0 27,6.0441559 27,13.5 Z"></path>
-          </g>
-          <g transform="translate(8.0, 8.0)">
-            <circle fill="#FFFFFF" cx="5.5" cy="5.5" r="5.4999962"></circle>
-          </g>
-        </svg>
-      </div>
-      <div class="mapbox-bottom">
-        <a class="text" href="https://www.mapbox.com/about/maps/">© Mapbox</a>
-        <a class="text" href="https://www.openstreetmap.org/about/"=>© OpenStreetMap</a>
-        <a id="third" href="https://apps.mapbox.com/feedback/?owner=mapbox&amp;id=light-v9&amp;access_token=pk.eyJ1Ijoic2ltcGxlcW9kZSIsImEiOiJja3Ewdm1qbzEwODd3MnZxbmZzaWR5dHU2In0.q3bYWUrysBloAAk10U0G6A">Improve this map</a>
-      </div>
-    </div>
-    <!-- end map sec -->
-    <!-- satrt footer -->
-    <div class="footer" id="contact">
-      <div class="container">
-        <div class="footer-top">
-          <div class="left">
-            <h5> About Us </h5>
-            <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corrupti dolorum, sint corporis nostrum, possimus unde eos vitae eius quasi saepe. </p>
-          </div>
-          <div class="center">
-            <h5> Contact info </h5>
-            <ul class="list">
-              <li class="item">
-                <i class="fa-solid fa-location-dot"></i>
-                <span> 1234 Altschul, Los Angeles, CA 10027-0000 </span>
-              </li>
-              <li class="item">
-                <i class="fa-solid fa-phone-flip"></i>
-                <span> +1 987 654 3210 </span>
-              </li>
-              <li class="item">
-                <i class="fa-regular fa-envelope"></i>
-                <span>
-                  <a href="mailto:admin@domain.com">admin@domain.com</a>
-                </span>
-              </li>
-            </ul>
-          </div>
-          <div class="right">
-            <h5> Opening hours </h5>
-            <div class="days">Monday - Thursday</div>
-            <div class="times">10:00 AM - 11:00 PM</div>
-            <div class="days"> FRIDAY - SUNDAY</div>
-            <div class="times">12:00 AM - 03:00 AM</div>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <p> © 2021 Touché. All rights reserved.</p>
-        </div>
-      </div>
-    </div>
-    <!-- end footer -->
-  </body>
+  </footer>
+
+  <a class="to-top" id="toTop" href="#top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" id="lbClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+    <img id="lbImg" src="" alt="">
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
 </html>
